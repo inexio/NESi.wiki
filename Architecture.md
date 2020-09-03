@@ -1,5 +1,3 @@
-# Architecture
-
 
 The overall system architecture is depicted on the following
 high-level diagram:
