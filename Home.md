@@ -33,9 +33,9 @@ For more information on `softboxen` or `NESi` please refer to our local [documen
 
 ### Supported Vendors
  - Alcatel  (nearly feature complete)
- - Huawei   (work in progress)
+ - Huawei   (nearly feature complete)
  - Edgecore (not implemented yet)
- - Keymile  (not implemented yet)
+ - Keymile  (work in progress)
  - Pbn      (not implemented yet)
  - Zhone    (not implemented yet)
 
